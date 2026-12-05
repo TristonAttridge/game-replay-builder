@@ -300,9 +300,9 @@ def main() -> None:
     lines = [
         "# Oath Card Art Index",
         "",
-        "**Context Budget Rule:** Read the transcript first, build an 8–14 card shortlist, and fetch **ONLY** the 2–4 shards containing those shortlisted cards (skip `oath_base_game_only.csv` for *New Foundations* games). Never load all shards blindly!",
+        "**Context Budget Rule:** **Single-Turn:** shortlist 8–14 cards and fetch at most 3–4 shards. **Two-Turn (Turn 2 HTML Export):** after Turn 1 locks the narrative, fetch all needed active shards (skip `oath_base_game_only.csv` for NF) to hydrate 2–4 gallery cards/round + hover-preview links on all mentioned cards.",
         "",
-        f"Covers all **{len(master_rows)}** non-Clockwork English *Oath* cards (`5.0–8.0 KB` each). Columns: `card_id,card_name,orient,image_url` (`orient`: `P`=portrait, `L`=landscape->tag `[Landscape Site]`, `S`=square). Pre-encoded `%28`/`%29`/`%27`.",
+        f"Covers all **{len(master_rows)}** non-Clockwork English *Oath* cards (`5.0–8.0 KB` each). Columns: `card_id,card_name,orient,image_url` (`orient`: `P`=portrait, `L`=landscape->tag `[Landscape Site]`, `S`=square). Pre-encoded `%28`/`%29`/`%27`. Card link: `https://cards.buriedgiant.com/card/<card_id>`.",
         "",
         "| File | Coverage | Rows | Size | Raw URL |",
         "|---|---|---:|---:|---|",
