@@ -1,73 +1,65 @@
-card_id,card_name,card_type,set_or_pool,orientation,image_url
-OATH-E05a-NF,Amber Doors (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Amber%20Doors%20%28NF%29.webp
-OATH-E11-OG,Ancient Forge,Edifice,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20Forge.webp
-OATH-E29b-NF,Bandit Forest (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Forest%20%28NF%29.webp
-OATH-E02b-NF,Bandit Market (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Market%20%28NF%29.webp
-OATH-E17b-NF,Bandit Patrols (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Patrols%20%28NF%29.webp
-OATH-E02-OG,Bandit Rampart,Edifice,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Rampart.webp
-OATH-E19b-NF,Bandit Tribunal (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Tribunal%20%28NF%29.webp
-OATH-E07b-NF,Blasted Pastures (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Blasted%20Pastures%20%28NF%29.webp
-OATH-E24a-NF,Boiling Lake (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Boiling%20Lake%20%28NF%29.webp
-OATH-E12b-NF,Broken Clock (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Clock%20%28NF%29.webp
-OATH-E12-OG,Broken Forge,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Forge.webp
-OATH-E06b-NF,Broken Forge (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Forge%20%28NF%29.webp
-OATH-E30b-NF,Broken Horn,Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Horn%20%28NF%29.webp
-OATH-E20b-NF,Cracked Rampart (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Rampart%20%28NF%29.webp
-OATH-E08b-NF,Desecrated Ground (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Desecrated%20Ground%20%28NF%29.webp
-OATH-E13b-NF,Drowned Library (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Drowned%20Library%20%28NF%29.webp
-OATH-E22b-NF,Empty Grounds (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Empty%20Grounds%20%28NF%29.webp
-OATH-E10-OG,Fallen Spire,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fallen%20Spire.webp
-OATH-E11b-NF,Fallen Spire (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fallen%20Spire%20%28NF%29.webp
-OATH-E07-OG,Festival District,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Festival%20District.webp
-OATH-E21a-NF,Festival District (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Festival%20District%20%28NF%29.webp
-OATH-E29a-NF,Forbidden Forest (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forbidden%20Forest%20%28NF%29.webp
-OATH-E30a-NF,Forest Horn,Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forest%20Horn%20%28NF%29.webp
-OATH-E05-OG,Forest Temple,Edifice,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forest%20Temple.webp
-OATH-E09a-NF,Giant's Path (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Giant%27s%20Path%20%28NF%29.webp
-OATH-E09b-NF,Giant's Rampage (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Giant%27s%20Rampage%20%28NF%29.webp
-OATH-E03a-NF,Grand Canal (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Canal%20%28NF%29.webp
-OATH-E12a-NF,Great Clock (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Clock%20%28NF%29.webp
-OATH-E06a-NF,Great Forge (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Forge%20%28NF%29.webp
-OATH-E02a-NF,Great Market (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Market%20%28NF%29.webp
-OATH-E09-OG,Great Spire,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Spire.webp
-OATH-E11a-NF,Great Spire (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Spire%20%28NF%29.webp
-OATH-E16b-NF,Hall of Bandits (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Bandits%20%28NF%29.webp
-OATH-E03-OG,Hall of Debate,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Debate.webp
-OATH-E01a-NF,Hall of Debate (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Debate%20%28NF%29.webp
-OATH-E16a-NF,Hall of Ministers (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Ministers%20%28NF%29.webp
-OATH-E04-OG,Hall of Mockery,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Mockery.webp
-OATH-E01b-NF,Hall of Mockery (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Mockery%20%28NF%29.webp
-OATH-E26a-NF,Hallowed Spring (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hallowed%20Spring%20%28NF%29.webp
-OATH-E25a-NF,Hidden Passages (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hidden%20Passages%20%28NF%29.webp
-OATH-E26b-NF,Hiding Place (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hiding%20Place%20%28NF%29.webp
-OATH-E05b-NF,Lost Doors (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Doors%20%28NF%29.webp
-OATH-E18b-NF,Lost Guardians (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Guardians%20%28NF%29.webp
-OATH-E03b-NF,Lost Lagoon (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Lagoon%20%28NF%29.webp
-OATH-E15a-NF,Marble Fountains (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Marble%20Fountains%20%28NF%29.webp
-OATH-E15b-NF,Murky Fountain (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Murky%20Fountain%20%28NF%29.webp
-OATH-E28a-NF,Oaken Fortress (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oaken%20Fortress%20%28NF%29.webp
-OATH-E22a-NF,Proving Grounds (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Proving%20Grounds%20%28NF%29.webp
-OATH-E17a-NF,Relic Patrols (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Relic%20Patrols%20%28NF%29.webp
-OATH-E28b-NF,Rotting Fortress (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rotting%20Fortress%20%28NF%29.webp
-OATH-E04b-NF,Ruined Baths (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Baths%20%28NF%29.webp
-OATH-E27b-NF,Ruined School (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20School%20%28NF%29.webp
-OATH-E06-OG,Ruined Temple,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Temple.webp
-OATH-E10b-NF,Ruined Temple (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Temple%20%28NF%29.webp
-OATH-E08a-NF,Sacred Ground (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sacred%20Ground%20%28NF%29.webp
-OATH-E27a-NF,School of Vines (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/School%20of%20Vines%20%28NF%29.webp
-OATH-E14b-NF,Shattered Portal (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shattered%20Portal%20%28NF%29.webp
-OATH-E25b-NF,Sinking Passages (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sinking%20Passages%20%28NF%29.webp
-OATH-E23a-NF,Spiral Castle (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiral%20Castle%20%28NF%29.webp
-OATH-E23b-NF,Spiral Dungeons (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiral%20Dungeons%20%28NF%29.webp
-OATH-E01-OG,Sprawling Rampart,Edifice,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sprawling%20Rampart.webp
-OATH-E08-OG,Squalid District,Edifice,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Squalid%20District.webp
-OATH-E21b-NF,Squalid District (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Squalid%20District%20%28NF%29.webp
-OATH-E24b-NF,Still Boiling Lake (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Still%20Boiling%20Lake%20%28NF%29.webp
-OATH-E04a-NF,Stone Baths (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Stone%20Baths%20%28NF%29.webp
-OATH-E14a-NF,Stone Portal (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Stone%20Portal%20%28NF%29.webp
-OATH-E10a-NF,Temple of Ancestors (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Temple%20of%20Ancestors%20%28NF%29.webp
-OATH-E19a-NF,The Tribunal (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Tribunal%20%28NF%29.webp
-OATH-E18a-NF,Tome Guardians (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tome%20Guardians%20%28NF%29.webp
-OATH-E20a-NF,Towering Rampart (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Towering%20Rampart%20%28NF%29.webp
-OATH-E13a-NF,Underground Library (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Underground%20Library%20%28NF%29.webp
-OATH-E07a-NF,Wild Pastures (NF),Edifice,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Pastures%20%28NF%29.webp
+card_id,card_name,orient,image_url
+OATH-E05a-NF,Amber Doors (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Amber%20Doors%20%28NF%29.webp
+OATH-E11-OG,Ancient Forge,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20Forge.webp
+OATH-E29b-NF,Bandit Forest (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Forest%20%28NF%29.webp
+OATH-E02b-NF,Bandit Market (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Market%20%28NF%29.webp
+OATH-E17b-NF,Bandit Patrols (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Patrols%20%28NF%29.webp
+OATH-E02-OG,Bandit Rampart,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Rampart.webp
+OATH-E19b-NF,Bandit Tribunal (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Tribunal%20%28NF%29.webp
+OATH-E07b-NF,Blasted Pastures (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Blasted%20Pastures%20%28NF%29.webp
+OATH-E24a-NF,Boiling Lake (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Boiling%20Lake%20%28NF%29.webp
+OATH-E12b-NF,Broken Clock (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Clock%20%28NF%29.webp
+OATH-E06b-NF,Broken Forge (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Forge%20%28NF%29.webp
+OATH-E30b-NF,Broken Horn,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Horn%20%28NF%29.webp
+OATH-E20b-NF,Cracked Rampart (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Rampart%20%28NF%29.webp
+OATH-E08b-NF,Desecrated Ground (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Desecrated%20Ground%20%28NF%29.webp
+OATH-E13b-NF,Drowned Library (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Drowned%20Library%20%28NF%29.webp
+OATH-E22b-NF,Empty Grounds (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Empty%20Grounds%20%28NF%29.webp
+OATH-E11b-NF,Fallen Spire (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fallen%20Spire%20%28NF%29.webp
+OATH-E21a-NF,Festival District (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Festival%20District%20%28NF%29.webp
+OATH-E29a-NF,Forbidden Forest (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forbidden%20Forest%20%28NF%29.webp
+OATH-E30a-NF,Forest Horn,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forest%20Horn%20%28NF%29.webp
+OATH-E05-OG,Forest Temple,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forest%20Temple.webp
+OATH-E09a-NF,Giant's Path (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Giant%27s%20Path%20%28NF%29.webp
+OATH-E09b-NF,Giant's Rampage (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Giant%27s%20Rampage%20%28NF%29.webp
+OATH-E03a-NF,Grand Canal (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Canal%20%28NF%29.webp
+OATH-E12a-NF,Great Clock (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Clock%20%28NF%29.webp
+OATH-E06a-NF,Great Forge (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Forge%20%28NF%29.webp
+OATH-E02a-NF,Great Market (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Market%20%28NF%29.webp
+OATH-E11a-NF,Great Spire (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Spire%20%28NF%29.webp
+OATH-E16b-NF,Hall of Bandits (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Bandits%20%28NF%29.webp
+OATH-E01a-NF,Hall of Debate (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Debate%20%28NF%29.webp
+OATH-E16a-NF,Hall of Ministers (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Ministers%20%28NF%29.webp
+OATH-E01b-NF,Hall of Mockery (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Mockery%20%28NF%29.webp
+OATH-E26a-NF,Hallowed Spring (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hallowed%20Spring%20%28NF%29.webp
+OATH-E25a-NF,Hidden Passages (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hidden%20Passages%20%28NF%29.webp
+OATH-E26b-NF,Hiding Place (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hiding%20Place%20%28NF%29.webp
+OATH-E05b-NF,Lost Doors (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Doors%20%28NF%29.webp
+OATH-E18b-NF,Lost Guardians (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Guardians%20%28NF%29.webp
+OATH-E03b-NF,Lost Lagoon (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Lagoon%20%28NF%29.webp
+OATH-E15a-NF,Marble Fountains (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Marble%20Fountains%20%28NF%29.webp
+OATH-E15b-NF,Murky Fountain (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Murky%20Fountain%20%28NF%29.webp
+OATH-E28a-NF,Oaken Fortress (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oaken%20Fortress%20%28NF%29.webp
+OATH-E22a-NF,Proving Grounds (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Proving%20Grounds%20%28NF%29.webp
+OATH-E17a-NF,Relic Patrols (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Relic%20Patrols%20%28NF%29.webp
+OATH-E28b-NF,Rotting Fortress (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rotting%20Fortress%20%28NF%29.webp
+OATH-E04b-NF,Ruined Baths (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Baths%20%28NF%29.webp
+OATH-E27b-NF,Ruined School (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20School%20%28NF%29.webp
+OATH-E10b-NF,Ruined Temple (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Temple%20%28NF%29.webp
+OATH-E08a-NF,Sacred Ground (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sacred%20Ground%20%28NF%29.webp
+OATH-E27a-NF,School of Vines (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/School%20of%20Vines%20%28NF%29.webp
+OATH-E14b-NF,Shattered Portal (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shattered%20Portal%20%28NF%29.webp
+OATH-E25b-NF,Sinking Passages (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sinking%20Passages%20%28NF%29.webp
+OATH-E23a-NF,Spiral Castle (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiral%20Castle%20%28NF%29.webp
+OATH-E23b-NF,Spiral Dungeons (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiral%20Dungeons%20%28NF%29.webp
+OATH-E01-OG,Sprawling Rampart,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sprawling%20Rampart.webp
+OATH-E21b-NF,Squalid District (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Squalid%20District%20%28NF%29.webp
+OATH-E24b-NF,Still Boiling Lake (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Still%20Boiling%20Lake%20%28NF%29.webp
+OATH-E04a-NF,Stone Baths (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Stone%20Baths%20%28NF%29.webp
+OATH-E14a-NF,Stone Portal (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Stone%20Portal%20%28NF%29.webp
+OATH-E10a-NF,Temple of Ancestors (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Temple%20of%20Ancestors%20%28NF%29.webp
+OATH-E19a-NF,The Tribunal (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Tribunal%20%28NF%29.webp
+OATH-E18a-NF,Tome Guardians (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tome%20Guardians%20%28NF%29.webp
+OATH-E20a-NF,Towering Rampart (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Towering%20Rampart%20%28NF%29.webp
+OATH-E13a-NF,Underground Library (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Underground%20Library%20%28NF%29.webp
+OATH-E07a-NF,Wild Pastures (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Pastures%20%28NF%29.webp

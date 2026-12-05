@@ -33,11 +33,15 @@ MASTER_FIELDS = [
 SHARD_FIELDS = [
     "card_id",
     "card_name",
-    "card_type",
-    "set_or_pool",
-    "orientation",
+    "orient",
     "image_url",
 ]
+
+ORIENT_CODE = {
+    "portrait": "P",
+    "landscape": "L",
+    "square": "S",
+}
 
 CARD_TYPE_PRIORITY = [
     "Vision",
@@ -172,13 +176,15 @@ def main() -> None:
     master_rows = []
     for c in oath_cards:
         cid = c["id"]
+        orientation = infer_orientation(c)
         master_rows.append(
             {
                 "card_id": cid,
                 "card_name": c["name"],
                 "card_type": infer_card_type(c),
                 "set_or_pool": infer_set_or_pool(c),
-                "orientation": infer_orientation(c),
+                "orientation": orientation,
+                "orient": ORIENT_CODE[orientation],
                 "card_url": f"https://cards.buriedgiant.com/card/{cid}",
                 "image_url": encode_markdown_url(c["image"]),
             }
@@ -191,19 +197,25 @@ def main() -> None:
 
     MASTER_CSV_PATH.write_text(render_csv(master_rows, MASTER_FIELDS), encoding="utf-8")
 
+    nf_active = [r for r in master_rows if r["set_or_pool"] != "Base Game Only"]
+    bg_only = sorted(
+        [r for r in master_rows if r["set_or_pool"] == "Base Game Only"],
+        key=lambda r: (r["card_type"], r["card_name"].lower(), r["card_id"]),
+    )
+
     denizens = sorted(
-        [r for r in master_rows if r["card_type"] == "Denizen"],
+        [r for r in nf_active if r["card_type"] == "Denizen"],
         key=lambda r: (r["card_name"].lower(), r["card_id"]),
     )
 
     shard_specs = [
         (
             "oath_visions_sites_banners.csv",
-            "Visions, Oathkeeper Goals, Banners, Sites, Reliquary",
+            "Visions, Oathkeepers, Banners, Sites (NF/Shared)",
             sorted(
                 [
                     r
-                    for r in master_rows
+                    for r in nf_active
                     if r["card_type"]
                     in ("Vision", "Oathkeeper Goal", "Banner", "Site", "Reliquary")
                 ],
@@ -212,27 +224,27 @@ def main() -> None:
         ),
         (
             "oath_relics.csv",
-            "Relics",
+            "Relics (NF/Shared)",
             sorted(
-                [r for r in master_rows if r["card_type"] == "Relic"],
+                [r for r in nf_active if r["card_type"] == "Relic"],
                 key=lambda r: (r["card_name"].lower(), r["card_id"]),
             ),
         ),
         (
             "oath_edifices.csv",
-            "Edifices",
+            "Edifices (NF/Shared)",
             sorted(
-                [r for r in master_rows if r["card_type"] == "Edifice"],
+                [r for r in nf_active if r["card_type"] == "Edifice"],
                 key=lambda r: (r["card_name"].lower(), r["card_id"]),
             ),
         ),
         (
             "oath_legacies_chronicle.csv",
-            "Legacies, Chronicle, Setup",
+            "Legacies, Chronicle, Setup (NF/Shared)",
             sorted(
                 [
                     r
-                    for r in master_rows
+                    for r in nf_active
                     if r["card_type"] in ("Legacy", "Chronicle", "Setup")
                 ],
                 key=lambda r: (r["card_type"], r["card_name"].lower(), r["card_id"]),
@@ -240,23 +252,28 @@ def main() -> None:
         ),
         (
             "oath_denizens_a_d.csv",
-            "Denizens (A–D)",
+            "Denizens A–D (NF/Shared)",
             [r for r in denizens if "A" <= r["card_name"][0].upper() <= "D"],
         ),
         (
             "oath_denizens_e_l.csv",
-            "Denizens (E–L)",
+            "Denizens E–L (NF/Shared)",
             [r for r in denizens if "E" <= r["card_name"][0].upper() <= "L"],
         ),
         (
             "oath_denizens_m_r.csv",
-            "Denizens (M–R)",
+            "Denizens M–R (NF/Shared)",
             [r for r in denizens if "M" <= r["card_name"][0].upper() <= "R"],
         ),
         (
             "oath_denizens_s_z.csv",
-            "Denizens (S–Z)",
+            "Denizens S–Z (NF/Shared)",
             [r for r in denizens if "S" <= r["card_name"][0].upper() <= "Z"],
+        ),
+        (
+            "oath_base_game_only.csv",
+            "Pre-NF Base Game Only (skip for NF matches)",
+            bg_only,
         ),
     ]
 
@@ -267,7 +284,7 @@ def main() -> None:
         shard_path = SHARD_DIR / filename
         shard_path.write_text(csv_text, encoding="utf-8")
         byte_size = len(csv_text.encode("utf-8"))
-        assert byte_size < 11500, f"{filename} exceeded 11,500 bytes: {byte_size}"
+        assert byte_size < 9000, f"{filename} exceeded 9,000 bytes: {byte_size}"
         total_sharded += len(shard_rows)
         shard_meta.append((filename, description, len(shard_rows), byte_size))
 
@@ -283,10 +300,9 @@ def main() -> None:
     lines = [
         "# Oath Card Art Index",
         "",
-        f"Sharded index of all **{len(master_rows)}** non-Clockwork English *Oath* cards (`Base Game` + `New Foundations`). Every shard is `< 11 KB` so web browsing reads all rows untruncated.",
+        "**Context Budget Rule:** Read the transcript first, build an 8–14 card shortlist, and fetch **ONLY** the 2–4 shards containing those shortlisted cards (skip `oath_base_game_only.csv` for *New Foundations* games). Never load all shards blindly!",
         "",
-        "- Columns: `card_id,card_name,card_type,set_or_pool,orientation,image_url` (`card_url`: `https://cards.buriedgiant.com/card/<card_id>`)",
-        "- `image_url` pre-encodes `%28`, `%29`, `%27`, `%20` for Markdown embeds; tag `landscape` rows `[Landscape Site]`.",
+        f"Covers all **{len(master_rows)}** non-Clockwork English *Oath* cards (`5.0–8.0 KB` each). Columns: `card_id,card_name,orient,image_url` (`orient`: `P`=portrait, `L`=landscape->tag `[Landscape Site]`, `S`=square). Pre-encoded `%28`/`%29`/`%27`.",
         "",
         "| File | Coverage | Rows | Size | Raw URL |",
         "|---|---|---:|---:|---|",
@@ -299,7 +315,7 @@ def main() -> None:
     lines.append("")
 
     index_md = "\n".join(lines)
-    assert len(index_md.encode("utf-8")) < 2048, f"INDEX.md unexpectedly large: {len(index_md)}"
+    assert len(index_md.encode("utf-8")) < 2560, f"INDEX.md unexpectedly large: {len(index_md)}"
     INDEX_MD_PATH.write_text(index_md, encoding="utf-8")
 
     print(f"Wrote master index: {MASTER_CSV_PATH} ({len(master_rows)} rows)")

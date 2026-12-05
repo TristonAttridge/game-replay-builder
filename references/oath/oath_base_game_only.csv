@@ -1,0 +1,84 @@
+card_id,card_name,orient,image_url
+OATH-DS-OG,Banner of the Darkest Secret,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20Darkest%20Secret.webp
+OATH-PF2-OG,Banner of the People's Favor,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20People%27s%20Favor.webp
+OATH-129-OG,A Round of Ale,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/A%20Round%20of%20Ale.webp
+OATH-009-OG,Alchemist,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Alchemist.webp
+OATH-166-OG,Ancient Pact,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20Pact.webp
+OATH-141-OG,Ballot Box,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ballot%20Box.webp
+OATH-100-OG,Bandit Chief,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Chief.webp
+OATH-067-OG,Bewitch,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bewitch.webp
+OATH-094-OG,Boiling Lake,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Boiling%20Lake.webp
+OATH-022-OG,Book Burning,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Book%20Burning.webp
+OATH-197-OG,Bracken,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bracken.webp
+OATH-146-OG,Deed Writer,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Deed%20Writer.webp
+OATH-020-OG,Disgraced Captain,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Disgraced%20Captain.webp
+OATH-168-OG,Family Wagon,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Family%20Wagon.webp
+OATH-194-OG,Forest Council,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forest%20Council.webp
+OATH-075-OG,Forgotten Vault,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Forgotten%20Vault.webp
+OATH-186-OG,Giant Python,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Giant%20Python.webp
+OATH-099-OG,Gossip,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Gossip.webp
+OATH-038-OG,Inquisitor,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Inquisitor.webp
+OATH-005-OG,Keep,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Keep.webp
+OATH-044-OG,Long-Lost Heir,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Long-Lost%20Heir.webp
+OATH-032-OG,Magician's Code,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Magician%27s%20Code.webp
+OATH-010-OG,Martial Culture,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Martial%20Culture.webp
+OATH-049-OG,Memory of Home,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Memory%20of%20Home.webp
+OATH-139-OG,Relic Breaker,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Relic%20Breaker.webp
+OATH-095-OG,Relic Thief,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Relic%20Thief.webp
+OATH-173-OG,Relic Worship,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Relic%20Worship.webp
+OATH-091-OG,Riots,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Riots.webp
+OATH-088-OG,Royal Ambitions,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Royal%20Ambitions.webp
+OATH-174-OG,Sacred Ground,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sacred%20Ground.webp
+OATH-089-OG,Salt the Earth,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20the%20Earth.webp
+OATH-013-OG,Tinker's Fair,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tinker%27s%20Fair.webp
+OATH-110-OG,Tome Guardians,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tome%20Guardians.webp
+OATH-074-OG,Vow of Silence,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Silence.webp
+OATH-185-OG,Vow of Union,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Union.webp
+OATH-E12-OG,Broken Forge,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Forge.webp
+OATH-E10-OG,Fallen Spire,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fallen%20Spire.webp
+OATH-E07-OG,Festival District,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Festival%20District.webp
+OATH-E09-OG,Great Spire,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Spire.webp
+OATH-E03-OG,Hall of Debate,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Debate.webp
+OATH-E04-OG,Hall of Mockery,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hall%20of%20Mockery.webp
+OATH-E06-OG,Ruined Temple,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruined%20Temple.webp
+OATH-E08-OG,Squalid District,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Squalid%20District.webp
+OATH-DEV-OG,Oathkeeper of Devotion,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20Devotion.webp
+OATH-PRO-OG,Oathkeeper of Protection,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20Protection.webp
+OATH-R11-OG,Bandit Crown,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Crown.webp
+OATH-R19-OG,Book of Records,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Book%20of%20Records.webp
+OATH-R03-OG,Brass Horse,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Horse.webp
+OATH-R15-OG,Circlet of Command,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circlet%20of%20Command.webp
+OATH-R10-OG,Cracked Horn,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Horn.webp
+OATH-R07-OG,Cup of Plenty,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cup%20of%20Plenty.webp
+OATH-R02-OG,Cursed Cauldron,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cursed%20Cauldron.webp
+OATH-R09-OG,Dowsing Sticks,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dowsing%20Sticks.webp
+OATH-R20-OG,Dragonskin Drum,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dragonskin%20Drum.webp
+OATH-R05-OG,Grand Mask,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Mask.webp
+OATH-R06-OG,Horned Mask,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Horned%20Mask.webp
+OATH-R16-OG,Ivory Eye,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ivory%20Eye.webp
+OATH-R18-OG,Obsidian Cage,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Obsidian%20Cage.webp
+OATH-R14-OG,Oracular Pig,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oracular%20Pig.webp
+OATH-R12-OG,Ring of Devotion,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ring%20of%20Devotion.webp
+OATH-R13-OG,Skeleton Key,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skeleton%20Key.webp
+OATH-R01-OG,Sticky Fire,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sticky%20Fire.webp
+OATH-R04-OG,Truthful Harp,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Truthful%20Harp.webp
+OATH-R08-OG,Whistle,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whistle.webp
+OATH-REL01-OG,Brutal,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brutal.webp
+OATH-REL02-OG,Careless,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Careless.webp
+OATH-REL03-OG,Decadent,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Decadent.webp
+OATH-REL04-OG,Greedy,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Greedy.webp
+OATH-S01-OG,Ancient City,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20City.webp
+OATH-S03-OG,Buried Giant,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Buried%20Giant.webp
+OATH-S05-OG,Deep Woods,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Deep%20Woods.webp
+OATH-S08-OG,Great Slum,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Slum.webp
+OATH-S14-OG,Narrow Pass,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Narrow%20Pass.webp
+OATH-S17-OG,Rocky Coast,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rocky%20Coast.webp
+OATH-S18-OG,Salt Flats,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20Flats.webp
+OATH-S20-OG,Standing Stones,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Standing%20Stones.webp
+OATH-S21-OG,Steppe,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Steppe.webp
+OATH-S09-OG,The Tribunal,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Tribunal.webp
+OATH-V01-OG,Conspiracy,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Conspiracy.webp
+OATH-V05-OG,Vision of Conquest,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Conquest.webp
+OATH-V02-OG,Vision of Faith,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Faith.webp
+OATH-V03-OG,Vision of Rebellion,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Rebellion.webp
+OATH-V04-OG,Vision of Sanctuary,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Sanctuary.webp
