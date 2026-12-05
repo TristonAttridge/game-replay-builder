@@ -1,0 +1,77 @@
+card_id,card_name,card_type,set_or_pool,orientation,image_url
+OATH-DS-OG,Banner of the Darkest Secret,Banner,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20Darkest%20Secret.webp
+OATH-B02b-NF,Banner of the Darkest Secret - Festival (NF),Banner,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20Darkest%20Secret%20-%20Festival%20%28NF%29.webp
+OATH-B02a-NF,Banner of the Darkest Secret - Wandering Flame (NF),Banner,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20Darkest%20Secret%20-%20Wandering%20Flame%20%28NF%29.webp
+OATH-PF-OG,Banner of the Mob's Favor,Banner,oathbasegame,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20Mob%27s%20Favor.webp
+OATH-PF2-OG,Banner of the People's Favor,Banner,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20People%27s%20Favor.webp
+OATH-B01b-NF,Banner of the People's Favor - Grand Council (NF),Banner,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20People%27s%20Favor%20-%20Grand%20Council%20%28NF%29.webp
+OATH-B01a-NF,Banner of the People's Favor - Mob (NF),Banner,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Banner%20of%20the%20People%27s%20Favor%20-%20Mob%20%28NF%29.webp
+OATH-DEV-OG,Oathkeeper of Devotion,Oathkeeper Goal,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20Devotion.webp
+OATH-263-NF,Oathkeeper of Devotion (NF),Oathkeeper Goal,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Devotion%20Oath%20%28NF%29.webp
+OATH-PRO-OG,Oathkeeper of Protection,Oathkeeper Goal,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20Protection.webp
+OATH-264-NF,Oathkeeper of Protection (NF),Oathkeeper Goal,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Protection%20Oath%20%28NF%29.webp
+OATH-SUP-OG,Oathkeeper of Supremacy,Oathkeeper Goal,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20Supremacy.webp
+OATH-265-NF,Oathkeeper of Supremacy (NF),Oathkeeper Goal,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Supremacy%20Oath%20%28NF%29.webp
+OATH-PEO-OG,Oathkeeper of the People,Oathkeeper Goal,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oathkeeper%20of%20the%20People.webp
+OATH-266-NF,Oathkeeper of the People (NF),Oathkeeper Goal,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/People%20Oath%20%28NF%29.webp
+OATH-REL01-OG,Brutal,Reliquary,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brutal.webp
+OATH-REL02-OG,Careless,Reliquary,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Careless.webp
+OATH-REL03-OG,Decadent,Reliquary,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Decadent.webp
+OATH-REL04-OG,Greedy,Reliquary,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Greedy.webp
+OATH-S01-OG,Ancient City,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20City.webp
+OATH-S08-NF,Ancient City (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20City%20%28NF%29.webp
+OATH-S02-OG,Barren Coast,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Barren%20Coast.webp
+OATH-S04-NF,Broken Peaks (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Broken%20Peaks%20%28NF%29.webp
+OATH-S03-OG,Buried Giant,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Buried%20Giant.webp
+OATH-S19-NF,Buried Giant (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Buried%20Giant%20%28NF%29.webp
+OATH-S04-OG,Charming Valley,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Charming%20Valley.webp
+OATH-S05-OG,Deep Woods,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Deep%20Woods.webp
+OATH-S11-NF,Deep Woods (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Deep%20Woods%20%28NF%29.webp
+OATH-S10-NF,Desolate Shore (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Desolate%20Shore%20%28NF%29.webp
+OATH-S06-OG,Drowned City,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Drowned%20City.webp
+OATH-S22-NF,Dunes (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dunes%20%28NF%29.webp
+OATH-S01-NF,Fair Isle (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fair%20Isle%20%28NF%29.webp
+OATH-S07-OG,Fertile Valley,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fertile%20Valley.webp
+OATH-S16-NF,Golden Valley (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Golden%20Valley%20%28NF%29.webp
+OATH-S08-OG,Great Slum,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Slum.webp
+OATH-S20-NF,Great Slum (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Slum%20%28NF%29.webp
+OATH-S21-NF,Green Shore (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Green%20Shore%20%28NF%29.webp
+OATH-S18-NF,Headwaters (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Headwaters%20%28NF%29.webp
+OATH-S06-NF,Hidden Place (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Hidden%20Place%20%28NF%29.webp
+OATH-S10-OG,Lush Coast,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lush%20Coast.webp
+OATH-S11-OG,Marshes,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Marshes.webp
+OATH-S12-OG,Mine,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Mine.webp
+OATH-S13-NF,Mines (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Mines%20%28NF%29.webp
+OATH-S13-OG,Mountain,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Mountain.webp
+OATH-S14-OG,Narrow Pass,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Narrow%20Pass.webp
+OATH-S12-NF,Narrow Pass (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Narrow%20Pass%20%28NF%29.webp
+OATH-S09-NF,Painted Towers (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Painted%20Towers%20%28NF%29.webp
+OATH-S15-OG,Plains,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Plains.webp
+OATH-S16-OG,River,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/River.webp
+OATH-S17-NF,Riverbank (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Riverbank%20%28NF%29.webp
+OATH-S17-OG,Rocky Coast,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rocky%20Coast.webp
+OATH-S23-NF,Rocky Coast (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rocky%20Coast%20%28NF%29.webp
+OATH-S18-OG,Salt Flats,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20Flats.webp
+OATH-S14-NF,Salt Flats (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20Flats%20%28NF%29.webp
+OATH-S19-OG,Shrouded Wood,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shrouded%20Wood.webp
+OATH-S24-NF,Shrouded Woods (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shrouded%20Woods%20%28NF%29.webp
+OATH-S07-NF,Solitary Pillar (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Solitary%20Pillar%20%28NF%29.webp
+OATH-S20-OG,Standing Stones,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Standing%20Stones.webp
+OATH-S05-NF,Standing Stones (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Standing%20Stones%20%28NF%29.webp
+OATH-S21-OG,Steppe,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Steppe.webp
+OATH-S15-NF,Steppe (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Steppe%20%28NF%29.webp
+OATH-S02-NF,Sunken Isles (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sunken%20Isles%20%28NF%29.webp
+OATH-S22-OG,The Hidden Place,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Hidden%20Place.webp
+OATH-S09-OG,The Tribunal,Site,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Tribunal.webp
+OATH-S03-NF,Tidal Marshes (NF),Site,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tidal%20Marshes%20%28NF%29.webp
+OATH-S23-OG,Wastes,Site,Base Game,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wastes.webp
+OATH-V01-OG,Conspiracy,Vision,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Conspiracy.webp
+OATH-V1-NF,Conspiracy (NF),Vision,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Conspiracy%20%28NF%29.webp
+OATH-V05-OG,Vision of Conquest,Vision,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Conquest.webp
+OATH-V5-NF,Vision of Conquest (NF),Vision,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Conquest%20%28NF%29.webp
+OATH-V02-OG,Vision of Faith,Vision,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Faith.webp
+OATH-V2-NF,Vision of Faith (NF),Vision,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Faith%20%28NF%29.webp
+OATH-V03-OG,Vision of Rebellion,Vision,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Rebellion.webp
+OATH-V3-NF,Vision of Rebellion (NF),Vision,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Rebellion%20%28NF%29.webp
+OATH-V04-OG,Vision of Sanctuary,Vision,Base Game Only,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Sanctuary.webp
+OATH-V4-NF,Vision of Sanctuary (NF),Vision,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vision%20of%20Sanctuary%20%28NF%29.webp
