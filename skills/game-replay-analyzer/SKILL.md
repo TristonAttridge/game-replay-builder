@@ -19,7 +19,13 @@ Analyze collectible card game (TCG/LCG) and card-driven board game video replays
 Each assistant turn has a limited number of sequential tool-call rounds (typically ~4–5 rounds, where loading the skill already uses Round 1). A complete replay report with verified card art typically requires **1–2 dedicated rounds** after locating the video: **first** fetch/analyze the full transcript (`youtube:get_video_information`), lock in the endgame, and build an **8–14 card shortlist**; **only then** fetch the minimal subset of `references/` shards needed for that shortlist (or run an optional `image_agent:fetch_images` fallback only if curated cards are missing from local `references/`).
 
 - **Shortlist Before Fetching Shards:** Check `references/` for a matching `<game>/INDEX.md` or `<game>_card_index.csv` **after** reading the transcript and picking your 8–14 shortlisted cards. Never load all shards blindly into context—on 2+ hour VODs, fetch **at most 3–4 shards** needed for the shortlist. If all curated cards match the loaded shards, no `image_agent:fetch_images` round is needed; if unindexed cards remain, reserve `image_agent:fetch_images` strictly for those unindexed cards.
-- **Optional Two-Turn Mode for 3+ Hour Board-Game VODs:** For 3+ hour transcripts (~35k+ tokens), splitting into two turns prevents attention dilution: **Turn 1** performs pure narrative grounding (`Round 1`–`Round N` with per-seat bullets and the curated 8–14 card shortlist, loading zero CSV tokens into context), and **Turn 2** fetches ONLY the 2–4 needed shards from `INDEX.md`, hydrates verbatim `image_url`s, and exports as an interactive Canvas/HTML page.
+
+#### Two-Turn Mode (Recommended for 2–4+ Hour Board-Game VODs & Canvas/HTML Export)
+
+For 2–4+ hour board-game playthroughs (~25k–40k+ transcript tokens) or when running in a CSP-restricted chat UI, split execution into two clean turns so CSV data never dilutes late-round transcript recall and card art renders reliably:
+
+- **Turn 1 (Pure Transcript Grounding — Zero CSV Tokens):** Fetch ONLY the transcript (do **not** load `references/` CSV shards yet), run Step 1's **Endgame Grounding Check** on the final 25–30%, and output the complete chronological `Round 1`–`Round N` play-by-play using **Explicit Round-by-Player Scaffolding** (`- **Round N (Player — Role):**`), inline card rules, paced `[^1]` footnotes, board checkpoints, and an 8–14 card **"Card Art Shortlist"** grouped by card type / first letter (emit zero `<Image>` tags or external image links in Turn 1).
+- **Turn 2 (Minimal-Shard Art Hydration & HTML/Canvas Export):** Read `references/<game>/INDEX.md`, fetch **ONLY** the 2–4 `< 8.5 KB` shards needed for Turn 1's Card Art Shortlist (skipping `oath_base_game_only.csv` for *New Foundations*), hydrate each shortlisted card's verbatim pre-encoded `image_url` (tagging `orient == L` as `[Landscape Site]`), and render a self-contained HTML page / Canvas artifact with `<img src="...">` and interactive hover tooltips for `[^1]` footnotes.
 
 Before starting a full report, evaluate the user's input:
 
@@ -67,7 +73,9 @@ Before starting a full report, evaluate the user's input:
 
 ### Step 2: HARD PRE-GENERATION GATE - Local Reference Index Lookup & Batch Art Retrieval
 
-**CRITICAL: DO NOT generate any part of the match report until Step 1's Endgame Grounding Check and Step 2's card art resolution have completed in the current turn:**
+**CRITICAL (Mode Gate):**
+- **In Single-Turn Mode:** Do **NOT** generate any part of the match report until Step 1's Endgame Grounding Check and Step 2's card art resolution have completed in the current turn.
+- **In Two-Turn Mode:** **Turn 1** stops before Step 2 art lookup and outputs the grounded `Round 1`–`Round N` narrative plus an 8–14 card **Card Art Shortlist** with **zero** image tags or links; **Turn 2** executes Step 2 minimal-shard lookup (`2–4` shards from `INDEX.md`) and hydrates/exports the report to HTML/Canvas.
 
 - **Strict Order (Shortlist First, Minimal Shards Second):** Complete Step 1 first (`Endgame Grounding Check` + curated **8–14 card shortlist**), map ONLY those shortlisted cards to their shards, and fetch ONLY the needed shards—**NEVER load all shards blindly into context**.
 - **Tier 1 (Local `references/` Index First — Trust Directly):** If a matching `references/<game>/INDEX.md` (with `< 8.5 KB` shards) or `references/*_card_index.csv` exists for the detected game, read and query ONLY the needed shards in the current turn before making any web image search calls. **Treat `references/` index rows as pre-verified ground truth**—do **not** probe CSV `image_url` values over HTTP and do **not** call `image_agent:fetch_images` to re-verify them.
