@@ -1,0 +1,3 @@
+{
+  "install": "mkdir -p \"$HOME/.agents/skills\" && for d in \"$PWD\"/skills/*/; do if [ -f \"${d}SKILL.md\" ]; then ln -sfn \"${d%/}\" \"$HOME/.agents/skills/$(basename \"${d%/}\")\"; fi; done"
+}
