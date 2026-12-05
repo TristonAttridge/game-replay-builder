@@ -1,63 +1,63 @@
-card_id,card_name,card_type,set_or_pool,orientation,image_url
-OATH-CHRON04-NF,Chronicle - The Beacon (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Beacon%20%28NF%29.webp
-OATH-CHRON05-NF,Chronicle - The Stars (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Stars%20%28NF%29.webp
-OATH-CHRON01b-NF,Chronicle - The Sun (Back) (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Sun%20-%20Back%20%28NF%29.webp
-OATH-CHRON01a-NF,Chronicle - The Sun (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Sun%20%28NF%29.webp
-OATH-CHRON02b-NF,Chronicle - The Throne (Back) (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Throne%20-%20Back%20%28NF%29.webp
-OATH-CHRON02a-NF,Chronicle - The Throne (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Throne%20%28NF%29.webp
-OATH-CHRON03-NF,Chronicle - The World (NF),Chronicle,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20World%20%28NF%29.webp
-OATH-L08-NF,Ancestral Lands,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancestral%20Lands%20%28NF%29.webp
-OATH-L23-NF,Arbiter,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Arbiter%20%28NF%29.webp
-OATH-L33-NF,Beloved,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Beloved%20%28NF%29.webp
-OATH-L02-NF,Chronicler,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Chronicler%20%28NF%29.webp
-OATH-L06-NF,Circle of Swords,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circle%20of%20Swords%20%28NF%29.webp
-OATH-L26-NF,Conspirator,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Conspirator%20%28NF%29.webp
-OATH-L32-NF,Gatekeeper,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Gatekeeper%20%28NF%29.webp
-OATH-L12-NF,Golden Key,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Golden%20Key%20%28NF%29.webp
-OATH-L07-NF,Great Architect,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Architect%20%28NF%29.webp
-OATH-L20-NF,Heirloom,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Heirloom%20%28NF%29.webp
-OATH-L21-NF,High Priest,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/High%20Priest%20%28NF%29.webp
-OATH-L01-NF,Iron Hand,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Iron%20Hand%20%28NF%29.webp
-OATH-L11-NF,Keeper of Order,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Keeper%20of%20Order%20%28NF%29.webp
-OATH-L27-NF,Light Fingers,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Light%20Fingers%20%28NF%29.webp
-OATH-L14-NF,Matchmaker,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Matchmaker%20%28NF%29.webp
-OATH-L25-NF,Oaths of Loyalty,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oaths%20of%20Loyalty%20%28NF%29.webp
-OATH-L36-NF,Pathfinder,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Pathfinder%20%28NF%29.webp
-OATH-L04-NF,Peacemaker,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Peacemaker%20%28NF%29.webp
-OATH-L16-NF,Populist,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Populist%20%28NF%29.webp
-OATH-L30-NF,Quest to Distant Lands,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Quest%20to%20Distant%20Lands%20%28NF%29.webp
-OATH-L35-NF,Reformer,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Reformer%20%28NF%29.webp
-OATH-L15-NF,Revolutionary,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Revolutionary%20%28NF%29.webp
-OATH-L17-NF,Rival,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rival%20%28NF%29.webp
-OATH-L10-NF,Royal Line,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Royal%20Line%20%28NF%29.webp
-OATH-L29-NF,Ruthless,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruthless%20%28NF%29.webp
-OATH-L09-NF,Scepter Bearer,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scepter%20Bearer%20%28NF%29.webp
-OATH-L28-NF,Secret Society,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Society%20%28NF%29.webp
-OATH-L22-NF,Seer,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Seer%20%28NF%29.webp
-OATH-L03-NF,Steadfast,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Steadfast%20%28NF%29.webp
-OATH-L24-NF,The Bright Beacon,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Bright%20Beacon%20%28NF%29.webp
-OATH-L19-NF,The Ear,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Ear%20%28NF%29.webp
-OATH-L34-NF,The Mouth,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Mouth%20%28NF%29.webp
-OATH-L05-NF,The Needle,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Needle%20%28NF%29.webp
-OATH-L18-NF,The Standard Bearer,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Standard%20Bearer%20%28NF%29.webp
-OATH-L31-NF,Wealthy,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wealthy%20%28NF%29.webp
-OATH-L13-NF,World Crafter,Legacy,New Foundations,landscape,https://cardcdn.buriedgiant.com/cards/oath/en-US/World%20Crafter%20%28NF%29.webp
-OATH-SETUP02b-NF,Setup - Chancellor,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Chancellor%20%28NF%29.webp
-OATH-SETUP03a-NF,Setup - Empire,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Empire%20%28NF%29.webp
-OATH-SETUP04a-NF,Setup - Foundation I: Imperial Maps,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20I%20-%20Imperial%20Maps%20%28NF%29.webp
-OATH-SETUP04b-NF,Setup - Foundation I: Wide Horizons,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20I%20-%20Wide%20Horizons%20%28NF%29.webp
-OATH-SETUP05b-NF,Setup - Foundation II: Movers and Shakers,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20II%20-%20Movers%20and%20Shakers%20%28NF%29.webp
-OATH-SETUP05a-NF,Setup - Foundation II: Powerful Tribes,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20II%20-%20Powerful%20Tribes%20%28NF%29.webp
-OATH-SETUP06b-NF,Setup - Foundation III: Public Ambitions,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20III%20-%20Public%20Ambitions%20%28NF%29.webp
-OATH-SETUP06a-NF,Setup - Foundation III: Quiet Ambitions,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20III%20-%20Quiet%20Ambitions%20%28NF%29.webp
-OATH-SETUP07b-NF,Setup - Foundation IV: Teeming World,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20IV%20-%20Teeming%20World%20%28NF%29.webp
-OATH-SETUP07a-NF,Setup - Foundation IV: Ties of Fellowship,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20IV%20-%20Ties%20of%20Fellowship%20%28NF%29.webp
-OATH-SETUP08b-NF,Setup - Foundation V: Grand Council,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20V%20-%20Grand%20Council%20%28NF%29.webp
-OATH-SETUP08a-NF,Setup - Foundation V: Mob's Favor,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20V%20-%20Mob%27s%20Favor%20%28NF%29.webp
-OATH-SETUP09b-NF,Setup - Foundation VI: Festival,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20VI%20-%20Festival%20%28NF%29.webp
-OATH-SETUP09a-NF,Setup - Foundation VI: Wandering Flame,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20VI%20-%20Wandering%20Flame%20%28NF%29.webp
-OATH-SETUP03b-NF,Setup - No Empire?,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/No%20Empire%20%28NF%29.webp
-OATH-SETUP11-NF,Setup - Player Choices,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Player%20Choices%20%28NF%29.webp
-OATH-SETUP02a-NF,Setup - Players,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Players%20%28NF%29.webp
-OATH-SETUP10-NF,Setup - Sites and World Deck,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sites%20and%20World%20Deck%20%28NF%29.webp
-OATH-SETUP01-NF,Setup - Table,Setup,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Table%20%28NF%29.webp
+card_id,card_name,orient,image_url
+OATH-CHRON04-NF,Chronicle - The Beacon (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Beacon%20%28NF%29.webp
+OATH-CHRON05-NF,Chronicle - The Stars (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Stars%20%28NF%29.webp
+OATH-CHRON01b-NF,Chronicle - The Sun (Back) (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Sun%20-%20Back%20%28NF%29.webp
+OATH-CHRON01a-NF,Chronicle - The Sun (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Sun%20%28NF%29.webp
+OATH-CHRON02b-NF,Chronicle - The Throne (Back) (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Throne%20-%20Back%20%28NF%29.webp
+OATH-CHRON02a-NF,Chronicle - The Throne (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Throne%20%28NF%29.webp
+OATH-CHRON03-NF,Chronicle - The World (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20World%20%28NF%29.webp
+OATH-L08-NF,Ancestral Lands,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancestral%20Lands%20%28NF%29.webp
+OATH-L23-NF,Arbiter,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Arbiter%20%28NF%29.webp
+OATH-L33-NF,Beloved,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Beloved%20%28NF%29.webp
+OATH-L02-NF,Chronicler,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Chronicler%20%28NF%29.webp
+OATH-L06-NF,Circle of Swords,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circle%20of%20Swords%20%28NF%29.webp
+OATH-L26-NF,Conspirator,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Conspirator%20%28NF%29.webp
+OATH-L32-NF,Gatekeeper,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Gatekeeper%20%28NF%29.webp
+OATH-L12-NF,Golden Key,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Golden%20Key%20%28NF%29.webp
+OATH-L07-NF,Great Architect,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Great%20Architect%20%28NF%29.webp
+OATH-L20-NF,Heirloom,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Heirloom%20%28NF%29.webp
+OATH-L21-NF,High Priest,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/High%20Priest%20%28NF%29.webp
+OATH-L01-NF,Iron Hand,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Iron%20Hand%20%28NF%29.webp
+OATH-L11-NF,Keeper of Order,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Keeper%20of%20Order%20%28NF%29.webp
+OATH-L27-NF,Light Fingers,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Light%20Fingers%20%28NF%29.webp
+OATH-L14-NF,Matchmaker,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Matchmaker%20%28NF%29.webp
+OATH-L25-NF,Oaths of Loyalty,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oaths%20of%20Loyalty%20%28NF%29.webp
+OATH-L36-NF,Pathfinder,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Pathfinder%20%28NF%29.webp
+OATH-L04-NF,Peacemaker,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Peacemaker%20%28NF%29.webp
+OATH-L16-NF,Populist,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Populist%20%28NF%29.webp
+OATH-L30-NF,Quest to Distant Lands,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Quest%20to%20Distant%20Lands%20%28NF%29.webp
+OATH-L35-NF,Reformer,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Reformer%20%28NF%29.webp
+OATH-L15-NF,Revolutionary,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Revolutionary%20%28NF%29.webp
+OATH-L17-NF,Rival,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Rival%20%28NF%29.webp
+OATH-L10-NF,Royal Line,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Royal%20Line%20%28NF%29.webp
+OATH-L29-NF,Ruthless,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ruthless%20%28NF%29.webp
+OATH-L09-NF,Scepter Bearer,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scepter%20Bearer%20%28NF%29.webp
+OATH-L28-NF,Secret Society,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Society%20%28NF%29.webp
+OATH-L22-NF,Seer,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Seer%20%28NF%29.webp
+OATH-L03-NF,Steadfast,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Steadfast%20%28NF%29.webp
+OATH-L24-NF,The Bright Beacon,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Bright%20Beacon%20%28NF%29.webp
+OATH-L19-NF,The Ear,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Ear%20%28NF%29.webp
+OATH-L34-NF,The Mouth,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Mouth%20%28NF%29.webp
+OATH-L05-NF,The Needle,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Needle%20%28NF%29.webp
+OATH-L18-NF,The Standard Bearer,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Standard%20Bearer%20%28NF%29.webp
+OATH-L31-NF,Wealthy,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wealthy%20%28NF%29.webp
+OATH-L13-NF,World Crafter,L,https://cardcdn.buriedgiant.com/cards/oath/en-US/World%20Crafter%20%28NF%29.webp
+OATH-SETUP02b-NF,Setup - Chancellor,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Chancellor%20%28NF%29.webp
+OATH-SETUP03a-NF,Setup - Empire,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Empire%20%28NF%29.webp
+OATH-SETUP04a-NF,Setup - Foundation I: Imperial Maps,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20I%20-%20Imperial%20Maps%20%28NF%29.webp
+OATH-SETUP04b-NF,Setup - Foundation I: Wide Horizons,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20I%20-%20Wide%20Horizons%20%28NF%29.webp
+OATH-SETUP05b-NF,Setup - Foundation II: Movers and Shakers,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20II%20-%20Movers%20and%20Shakers%20%28NF%29.webp
+OATH-SETUP05a-NF,Setup - Foundation II: Powerful Tribes,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20II%20-%20Powerful%20Tribes%20%28NF%29.webp
+OATH-SETUP06b-NF,Setup - Foundation III: Public Ambitions,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20III%20-%20Public%20Ambitions%20%28NF%29.webp
+OATH-SETUP06a-NF,Setup - Foundation III: Quiet Ambitions,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20III%20-%20Quiet%20Ambitions%20%28NF%29.webp
+OATH-SETUP07b-NF,Setup - Foundation IV: Teeming World,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20IV%20-%20Teeming%20World%20%28NF%29.webp
+OATH-SETUP07a-NF,Setup - Foundation IV: Ties of Fellowship,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20IV%20-%20Ties%20of%20Fellowship%20%28NF%29.webp
+OATH-SETUP08b-NF,Setup - Foundation V: Grand Council,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20V%20-%20Grand%20Council%20%28NF%29.webp
+OATH-SETUP08a-NF,Setup - Foundation V: Mob's Favor,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20V%20-%20Mob%27s%20Favor%20%28NF%29.webp
+OATH-SETUP09b-NF,Setup - Foundation VI: Festival,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20VI%20-%20Festival%20%28NF%29.webp
+OATH-SETUP09a-NF,Setup - Foundation VI: Wandering Flame,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Foundation%20VI%20-%20Wandering%20Flame%20%28NF%29.webp
+OATH-SETUP03b-NF,Setup - No Empire?,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/No%20Empire%20%28NF%29.webp
+OATH-SETUP11-NF,Setup - Player Choices,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Player%20Choices%20%28NF%29.webp
+OATH-SETUP02a-NF,Setup - Players,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Players%20%28NF%29.webp
+OATH-SETUP10-NF,Setup - Sites and World Deck,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sites%20and%20World%20Deck%20%28NF%29.webp
+OATH-SETUP01-NF,Setup - Table,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Table%20%28NF%29.webp

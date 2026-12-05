@@ -1,89 +1,83 @@
-card_id,card_name,card_type,set_or_pool,orientation,image_url
-OATH-174-OG,Sacred Ground,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sacred%20Ground.webp
-OATH-142,Saddle Makers,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Saddle%20Makers.webp
-OATH-147,Salad Days,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salad%20Days.webp
-OATH-089-OG,Salt the Earth,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20the%20Earth.webp
-OATH-089-NF,Salt the Earth (NF),Denizen,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20the%20Earth%20%28NF%29.webp
-OATH-008,Scouts,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scouts.webp
-OATH-019,Scryer,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scryer.webp
-OATH-072,Sealing Ward,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sealing%20Ward.webp
-OATH-240,Search Party,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Search%20Party.webp
-OATH-181,Second Chance,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Second%20Chance.webp
-OATH-016,Second Wind,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Second%20Wind.webp
-OATH-113,Secret Police,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Police.webp
-OATH-055,Secret Signal,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Signal.webp
-OATH-108,Shield Wall,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shield%20Wall.webp
-OATH-214,Shifting Fog,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shifting%20Fog.webp
-OATH-116,Siege Engines,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Siege%20Engines.webp
-OATH-217,Signal Trees,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Signal%20Trees.webp
-OATH-092,Silver Tongue,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Silver%20Tongue.webp
-OATH-238,Skilled Merchants,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skilled%20Merchants.webp
-OATH-102-OG,Slander,Denizen,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Slander.webp
-OATH-017,Sleight of Hand,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sleight%20of%20Hand.webp
-OATH-177,Small Friends,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Small%20Friends.webp
-OATH-098,Sneak Attack,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sneak%20Attack.webp
-OATH-158,Special Envoy,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Special%20Envoy.webp
-OATH-114,Specialist,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Specialist.webp
-OATH-162,Spell Breaker,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spell%20Breaker.webp
-OATH-232,Spinning Bee,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spinning%20Bee.webp
-OATH-033,Spirit Snare,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spirit%20Snare.webp
-OATH-228,Spoiled Supplies,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spoiled%20Supplies.webp
-OATH-167,Storm Caller,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Storm%20Caller.webp
-OATH-052,Storyteller,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Storyteller.webp
-OATH-037,Taming Charm,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Taming%20Charm.webp
-OATH-054,Tavern Songs,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tavern%20Songs.webp
-OATH-029,Tents,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tents.webp
-OATH-061,Terror Spells,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Terror%20Spells.webp
-OATH-027,The Gathering,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Gathering.webp
-OATH-137,The Great Levy,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Great%20Levy.webp
-OATH-042,The Old Oak,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Old%20Oak.webp
-OATH-244,The Red Seer,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Red%20Seer.webp
-OATH-179,Threatening Roar,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Threatening%20Roar.webp
-OATH-013-OG,Tinker's Fair,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tinker%27s%20Fair.webp
-OATH-013-NF,Tinker's Fair (NF),Denizen,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tinker%27s%20Fair%20%28NF%29.webp
-OATH-118,Toll Roads,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Toll%20Roads.webp
-OATH-110-OG,Tome Guardians,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tome%20Guardians.webp
-OATH-236,Town Meeting,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Town%20Meeting.webp
-OATH-221,Tracker,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tracker.webp
-OATH-051,Traveling Doctor,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Traveling%20Doctor.webp
-OATH-242,Traveling Negotiator,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Traveling%20Negotiator.webp
-OATH-239,Tribute Spoils,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tribute%20Spoils.webp
-OATH-041,True Names,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/True%20Names.webp
-OATH-209,True Oath,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/True%20Oath.webp
-OATH-069,Tutor,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tutor.webp
-OATH-170,Twin Brother,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Twin%20Brother.webp
-OATH-111,Tyrant,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tyrant.webp
-OATH-225,Unstable Summon,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Unstable%20Summon.webp
-OATH-132,Village Constable,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Village%20Constable.webp
-OATH-231,Village Idiot,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Village%20Idiot.webp
-OATH-196,Vow of Beastkin,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Beastkin.webp
-OATH-086-NF,Vow of Division (NF),Denizen,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Division%20%28NF%29.webp
-OATH-152,Vow of Kinship,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Kinship.webp
-OATH-121,Vow of Obedience,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Obedience.webp
-OATH-145,Vow of Peace,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Peace.webp
-OATH-193,Vow of Poverty,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Poverty.webp
-OATH-086-OG,Vow of Renewal,Denizen,Base Game,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Renewal.webp
-OATH-074-OG,Vow of Silence,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Silence.webp
-OATH-074-NF,Vow of Silence (NF),Denizen,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Silence%20%28NF%29.webp
-OATH-185-OG,Vow of Union,Denizen,Base Game Only,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Union.webp
-OATH-185-NF,Vow of Union (NF),Denizen,New Foundations,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Union%20%28NF%29.webp
-OATH-247,Vow of Wandering,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Wandering.webp
-OATH-203,Vow of Wisdom,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Wisdom.webp
-OATH-195,Walled Garden,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Walled%20Garden.webp
-OATH-187,War Tortoise,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/War%20Tortoise.webp
-OATH-202,Ward of Silence,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ward%20of%20Silence.webp
-OATH-025,Warning Signals,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Warning%20Signals.webp
-OATH-234,Watchdog,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Watchdog.webp
-OATH-169,Way Station,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Way%20Station.webp
-OATH-047,Wayside Inn,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wayside%20Inn.webp
-OATH-050,Welcoming Party,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Welcoming%20Party.webp
-OATH-211,Whispering Leaves,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whispering%20Leaves.webp
-OATH-198,Wild Allies,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Allies.webp
-OATH-189,Wild Cry,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Cry.webp
-OATH-153,Wild Mounts,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Mounts.webp
-OATH-077,Witch's Bargain,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Witch%27s%20Bargain.webp
-OATH-034,Wizard School,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wizard%20School.webp
-OATH-208,Wizard's Conclave,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wizard%27s%20Conclave.webp
-OATH-039,Wolves,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wolves.webp
-OATH-001,Wrestlers,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wrestlers.webp
-OATH-087,Zealots,Denizen,Base + NF,portrait,https://cardcdn.buriedgiant.com/cards/oath/en-US/Zealots.webp
+card_id,card_name,orient,image_url
+OATH-142,Saddle Makers,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Saddle%20Makers.webp
+OATH-147,Salad Days,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salad%20Days.webp
+OATH-089-NF,Salt the Earth (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Salt%20the%20Earth%20%28NF%29.webp
+OATH-008,Scouts,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scouts.webp
+OATH-019,Scryer,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Scryer.webp
+OATH-072,Sealing Ward,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sealing%20Ward.webp
+OATH-240,Search Party,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Search%20Party.webp
+OATH-181,Second Chance,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Second%20Chance.webp
+OATH-016,Second Wind,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Second%20Wind.webp
+OATH-113,Secret Police,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Police.webp
+OATH-055,Secret Signal,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Signal.webp
+OATH-108,Shield Wall,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shield%20Wall.webp
+OATH-214,Shifting Fog,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shifting%20Fog.webp
+OATH-116,Siege Engines,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Siege%20Engines.webp
+OATH-217,Signal Trees,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Signal%20Trees.webp
+OATH-092,Silver Tongue,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Silver%20Tongue.webp
+OATH-238,Skilled Merchants,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skilled%20Merchants.webp
+OATH-102-OG,Slander,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Slander.webp
+OATH-017,Sleight of Hand,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sleight%20of%20Hand.webp
+OATH-177,Small Friends,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Small%20Friends.webp
+OATH-098,Sneak Attack,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sneak%20Attack.webp
+OATH-158,Special Envoy,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Special%20Envoy.webp
+OATH-114,Specialist,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Specialist.webp
+OATH-162,Spell Breaker,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spell%20Breaker.webp
+OATH-232,Spinning Bee,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spinning%20Bee.webp
+OATH-033,Spirit Snare,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spirit%20Snare.webp
+OATH-228,Spoiled Supplies,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spoiled%20Supplies.webp
+OATH-167,Storm Caller,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Storm%20Caller.webp
+OATH-052,Storyteller,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Storyteller.webp
+OATH-037,Taming Charm,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Taming%20Charm.webp
+OATH-054,Tavern Songs,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tavern%20Songs.webp
+OATH-029,Tents,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tents.webp
+OATH-061,Terror Spells,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Terror%20Spells.webp
+OATH-027,The Gathering,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Gathering.webp
+OATH-137,The Great Levy,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Great%20Levy.webp
+OATH-042,The Old Oak,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Old%20Oak.webp
+OATH-244,The Red Seer,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Red%20Seer.webp
+OATH-179,Threatening Roar,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Threatening%20Roar.webp
+OATH-013-NF,Tinker's Fair (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tinker%27s%20Fair%20%28NF%29.webp
+OATH-118,Toll Roads,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Toll%20Roads.webp
+OATH-236,Town Meeting,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Town%20Meeting.webp
+OATH-221,Tracker,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tracker.webp
+OATH-051,Traveling Doctor,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Traveling%20Doctor.webp
+OATH-242,Traveling Negotiator,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Traveling%20Negotiator.webp
+OATH-239,Tribute Spoils,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tribute%20Spoils.webp
+OATH-041,True Names,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/True%20Names.webp
+OATH-209,True Oath,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/True%20Oath.webp
+OATH-069,Tutor,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tutor.webp
+OATH-170,Twin Brother,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Twin%20Brother.webp
+OATH-111,Tyrant,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Tyrant.webp
+OATH-225,Unstable Summon,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Unstable%20Summon.webp
+OATH-132,Village Constable,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Village%20Constable.webp
+OATH-231,Village Idiot,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Village%20Idiot.webp
+OATH-196,Vow of Beastkin,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Beastkin.webp
+OATH-086-NF,Vow of Division (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Division%20%28NF%29.webp
+OATH-152,Vow of Kinship,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Kinship.webp
+OATH-121,Vow of Obedience,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Obedience.webp
+OATH-145,Vow of Peace,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Peace.webp
+OATH-193,Vow of Poverty,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Poverty.webp
+OATH-086-OG,Vow of Renewal,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Renewal.webp
+OATH-074-NF,Vow of Silence (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Silence%20%28NF%29.webp
+OATH-185-NF,Vow of Union (NF),P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Union%20%28NF%29.webp
+OATH-247,Vow of Wandering,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Wandering.webp
+OATH-203,Vow of Wisdom,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Vow%20of%20Wisdom.webp
+OATH-195,Walled Garden,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Walled%20Garden.webp
+OATH-187,War Tortoise,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/War%20Tortoise.webp
+OATH-202,Ward of Silence,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ward%20of%20Silence.webp
+OATH-025,Warning Signals,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Warning%20Signals.webp
+OATH-234,Watchdog,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Watchdog.webp
+OATH-169,Way Station,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Way%20Station.webp
+OATH-047,Wayside Inn,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wayside%20Inn.webp
+OATH-050,Welcoming Party,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Welcoming%20Party.webp
+OATH-211,Whispering Leaves,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whispering%20Leaves.webp
+OATH-198,Wild Allies,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Allies.webp
+OATH-189,Wild Cry,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Cry.webp
+OATH-153,Wild Mounts,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wild%20Mounts.webp
+OATH-077,Witch's Bargain,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Witch%27s%20Bargain.webp
+OATH-034,Wizard School,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wizard%20School.webp
+OATH-208,Wizard's Conclave,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wizard%27s%20Conclave.webp
+OATH-039,Wolves,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wolves.webp
+OATH-001,Wrestlers,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wrestlers.webp
+OATH-087,Zealots,P,https://cardcdn.buriedgiant.com/cards/oath/en-US/Zealots.webp

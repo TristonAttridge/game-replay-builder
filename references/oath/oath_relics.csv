@@ -1,70 +1,51 @@
-card_id,card_name,card_type,set_or_pool,orientation,image_url
-OATH-R32-NF,Amber Flame (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Amber%20Flame%20%28NF%29.webp
-OATH-R22-NF,Ancient Writ (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20Writ%20%28NF%29.webp
-OATH-R37-NF,Bag of Siegeworks (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bag%20of%20Siegeworks%20%28NF%29.webp
-OATH-R11-OG,Bandit Crown,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Crown.webp
-OATH-R11-NF,Bandit Crown (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Crown%20%28NF%29.webp
-OATH-R30-NF,Bandit Standard (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Standard%20%28NF%29.webp
-OATH-R36-NF,Barbed Net (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Barbed%20Net%20%28NF%29.webp
-OATH-R35-NF,Black Sword (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Black%20Sword%20%28NF%29.webp
-OATH-R24-NF,Bone Dice (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bone%20Dice%20%28NF%29.webp
-OATH-R19-OG,Book of Records,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Book%20of%20Records.webp
-OATH-R19-NF,Book of Records (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Book%20of%20Records%20%28NF%29.webp
-OATH-R25-NF,Brass Army (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Army%20%28NF%29.webp
-OATH-R03-OG,Brass Horse,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Horse.webp
-OATH-R03-NF,Brass Horse (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Horse%20%28NF%29.webp
-OATH-R15-OG,Circlet of Command,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circlet%20of%20Command.webp
-OATH-R15-NF,Circlet of Command (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circlet%20of%20Command%20%28NF%29.webp
-OATH-R47-NF,Clay Rattle (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Clay%20Rattle%20%28NF%29.webp
-OATH-R10-OG,Cracked Horn,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Horn.webp
-OATH-R10-NF,Cracked Horn (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Horn%20%28NF%29.webp
-OATH-R21-NF,Crystal Vial (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Crystal%20Vial%20%28NF%29.webp
-OATH-R07-OG,Cup of Plenty,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cup%20of%20Plenty.webp
-OATH-R07-NF,Cup of Plenty (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cup%20of%20Plenty%20%28NF%29.webp
-OATH-R02-OG,Cursed Cauldron,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cursed%20Cauldron.webp
-OATH-R02-NF,Cursed Cauldron (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cursed%20Cauldron%20%28NF%29.webp
-OATH-R46-NF,Demon Tail (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Demon%20Tail%20%28NF%29.webp
-OATH-R09-OG,Dowsing Sticks,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dowsing%20Sticks.webp
-OATH-R09-NF,Dowsing Sticks (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dowsing%20Sticks%20%28NF%29.webp
-OATH-R20-OG,Dragonskin Drum,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dragonskin%20Drum.webp
-OATH-R20-NF,Dragonskin Drum (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dragonskin%20Drum%20%28NF%29.webp
-OATH-R27-NF,Fearsome Shield (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fearsome%20Shield%20%28NF%29.webp
-OATH-R05-OG,Grand Mask,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Mask.webp
-OATH-R05-NF,Grand Mask (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Mask%20%28NF%29.webp
-OATH-R06-OG,Horned Mask,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Horned%20Mask.webp
-OATH-R06-NF,Horned Mask (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Horned%20Mask%20%28NF%29.webp
-OATH-R26-NF,Imperial Seal (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Imperial%20Seal%20%28NF%29.webp
-OATH-R16-OG,Ivory Eye,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ivory%20Eye.webp
-OATH-R16-NF,Ivory Eye (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ivory%20Eye%20%28NF%29.webp
-OATH-R29-NF,Lost Tapestry (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Tapestry%20%28NF%29.webp
-OATH-R39-NF,Magic Carpet (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Magic%20Carpet%20%28NF%29.webp
-OATH-R45-NF,Magic Waterskin (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Magic%20Waterskin%20%28NF%29.webp
-OATH-R17-OG,Map,Relic,Base Game,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Map.webp
-OATH-R18-OG,Obsidian Cage,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Obsidian%20Cage.webp
-OATH-R18-NF,Obsidian Cage (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Obsidian%20Cage%20%28NF%29.webp
-OATH-R14-OG,Oracular Pig,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oracular%20Pig.webp
-OATH-R14-NF,Oracular Pig (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oracular%20Pig%20%28NF%29.webp
-OATH-R23-NF,Painted Trumpet (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Painted%20Trumpet%20%28NF%29.webp
-OATH-R12-OG,Ring of Devotion,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ring%20of%20Devotion.webp
-OATH-R12-NF,Ring of Devotion (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ring%20of%20Devotion%20%28NF%29.webp
-OATH-R38-NF,Secret Testament (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Testament%20%28NF%29.webp
-OATH-R17-NF,Shifting Map (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shifting%20Map%20%28NF%29.webp
-OATH-R43-NF,Sigil of the Eye (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sigil%20of%20the%20Eye%20%28NF%29.webp
-OATH-R44-NF,Sigil of the Heart (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sigil%20of%20the%20Heart%20%28NF%29.webp
-OATH-R31-NF,Silver Charm (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Silver%20Charm%20%28NF%29.webp
-OATH-R28-NF,Singing Mask (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Singing%20Mask%20%28NF%29.webp
-OATH-R13-OG,Skeleton Key,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skeleton%20Key.webp
-OATH-R13-NF,Skeleton Key (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skeleton%20Key%20%28NF%29.webp
-OATH-R41-NF,Spiteful Mirror (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiteful%20Mirror%20%28NF%29.webp
-OATH-R01-OG,Sticky Fire,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sticky%20Fire.webp
-OATH-R01-NF,Sticky Fire (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sticky%20Fire%20%28NF%29.webp
-OATH-R21-OG,The Grand Scepter,Relic,Base Game,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Grand%20Scepter.webp
-OATH-GrandScepter-NF,The Grand Scepter (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Grand%20Scepter%20%28NF%29.webp
-OATH-R04-OG,Truthful Harp,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Truthful%20Harp.webp
-OATH-R04-NF,Truthful Harp (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Truthful%20Harp%20%28NF%29.webp
-OATH-R42-NF,Weeping Banner (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Weeping%20Banner%20%28NF%29.webp
-OATH-R34-NF,Whispering Stone (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whispering%20Stone%20%28NF%29.webp
-OATH-R08-OG,Whistle,Relic,Base Game Only,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whistle.webp
-OATH-R08-NF,Whistle (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whistle%20%28NF%29.webp
-OATH-R33-NF,Wine of Welcome (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wine%20of%20Welcome%20%28NF%29.webp
-OATH-R40-NF,Yew Staff (NF),Relic,New Foundations,square,https://cardcdn.buriedgiant.com/cards/oath/en-US/Yew%20Staff%20%28NF%29.webp
+card_id,card_name,orient,image_url
+OATH-R32-NF,Amber Flame (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Amber%20Flame%20%28NF%29.webp
+OATH-R22-NF,Ancient Writ (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ancient%20Writ%20%28NF%29.webp
+OATH-R37-NF,Bag of Siegeworks (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bag%20of%20Siegeworks%20%28NF%29.webp
+OATH-R11-NF,Bandit Crown (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Crown%20%28NF%29.webp
+OATH-R30-NF,Bandit Standard (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bandit%20Standard%20%28NF%29.webp
+OATH-R36-NF,Barbed Net (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Barbed%20Net%20%28NF%29.webp
+OATH-R35-NF,Black Sword (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Black%20Sword%20%28NF%29.webp
+OATH-R24-NF,Bone Dice (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Bone%20Dice%20%28NF%29.webp
+OATH-R19-NF,Book of Records (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Book%20of%20Records%20%28NF%29.webp
+OATH-R25-NF,Brass Army (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Army%20%28NF%29.webp
+OATH-R03-NF,Brass Horse (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Brass%20Horse%20%28NF%29.webp
+OATH-R15-NF,Circlet of Command (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Circlet%20of%20Command%20%28NF%29.webp
+OATH-R47-NF,Clay Rattle (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Clay%20Rattle%20%28NF%29.webp
+OATH-R10-NF,Cracked Horn (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cracked%20Horn%20%28NF%29.webp
+OATH-R21-NF,Crystal Vial (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Crystal%20Vial%20%28NF%29.webp
+OATH-R07-NF,Cup of Plenty (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cup%20of%20Plenty%20%28NF%29.webp
+OATH-R02-NF,Cursed Cauldron (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Cursed%20Cauldron%20%28NF%29.webp
+OATH-R46-NF,Demon Tail (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Demon%20Tail%20%28NF%29.webp
+OATH-R09-NF,Dowsing Sticks (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dowsing%20Sticks%20%28NF%29.webp
+OATH-R20-NF,Dragonskin Drum (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Dragonskin%20Drum%20%28NF%29.webp
+OATH-R27-NF,Fearsome Shield (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Fearsome%20Shield%20%28NF%29.webp
+OATH-R05-NF,Grand Mask (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Grand%20Mask%20%28NF%29.webp
+OATH-R06-NF,Horned Mask (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Horned%20Mask%20%28NF%29.webp
+OATH-R26-NF,Imperial Seal (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Imperial%20Seal%20%28NF%29.webp
+OATH-R16-NF,Ivory Eye (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ivory%20Eye%20%28NF%29.webp
+OATH-R29-NF,Lost Tapestry (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Lost%20Tapestry%20%28NF%29.webp
+OATH-R39-NF,Magic Carpet (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Magic%20Carpet%20%28NF%29.webp
+OATH-R45-NF,Magic Waterskin (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Magic%20Waterskin%20%28NF%29.webp
+OATH-R17-OG,Map,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Map.webp
+OATH-R18-NF,Obsidian Cage (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Obsidian%20Cage%20%28NF%29.webp
+OATH-R14-NF,Oracular Pig (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Oracular%20Pig%20%28NF%29.webp
+OATH-R23-NF,Painted Trumpet (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Painted%20Trumpet%20%28NF%29.webp
+OATH-R12-NF,Ring of Devotion (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Ring%20of%20Devotion%20%28NF%29.webp
+OATH-R38-NF,Secret Testament (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Secret%20Testament%20%28NF%29.webp
+OATH-R17-NF,Shifting Map (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Shifting%20Map%20%28NF%29.webp
+OATH-R43-NF,Sigil of the Eye (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sigil%20of%20the%20Eye%20%28NF%29.webp
+OATH-R44-NF,Sigil of the Heart (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sigil%20of%20the%20Heart%20%28NF%29.webp
+OATH-R31-NF,Silver Charm (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Silver%20Charm%20%28NF%29.webp
+OATH-R28-NF,Singing Mask (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Singing%20Mask%20%28NF%29.webp
+OATH-R13-NF,Skeleton Key (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Skeleton%20Key%20%28NF%29.webp
+OATH-R41-NF,Spiteful Mirror (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Spiteful%20Mirror%20%28NF%29.webp
+OATH-R01-NF,Sticky Fire (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Sticky%20Fire%20%28NF%29.webp
+OATH-R21-OG,The Grand Scepter,S,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Grand%20Scepter.webp
+OATH-GrandScepter-NF,The Grand Scepter (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/The%20Grand%20Scepter%20%28NF%29.webp
+OATH-R04-NF,Truthful Harp (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Truthful%20Harp%20%28NF%29.webp
+OATH-R42-NF,Weeping Banner (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Weeping%20Banner%20%28NF%29.webp
+OATH-R34-NF,Whispering Stone (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whispering%20Stone%20%28NF%29.webp
+OATH-R08-NF,Whistle (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Whistle%20%28NF%29.webp
+OATH-R33-NF,Wine of Welcome (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Wine%20of%20Welcome%20%28NF%29.webp
+OATH-R40-NF,Yew Staff (NF),S,https://cardcdn.buriedgiant.com/cards/oath/en-US/Yew%20Staff%20%28NF%29.webp
