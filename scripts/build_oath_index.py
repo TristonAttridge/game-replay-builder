@@ -19,6 +19,9 @@ REFERENCES_DIR = REPO_ROOT / "references"
 MASTER_CSV_PATH = REFERENCES_DIR / "oath_card_index.csv"
 SHARD_DIR = REFERENCES_DIR / "oath"
 INDEX_MD_PATH = SHARD_DIR / "INDEX.md"
+SKILL_DIR = REPO_ROOT / "skills" / "game-replay-analyzer"
+SKILL_REFERENCES_DIR = SKILL_DIR / "references"
+SKILL_OATH_SHARD_DIR = SKILL_REFERENCES_DIR / "oath"
 
 MASTER_FIELDS = [
     "card_id",
@@ -278,11 +281,13 @@ def main() -> None:
     ]
 
     shard_meta = []
+    shard_outputs: list[tuple[str, str]] = []
     total_sharded = 0
     for filename, description, shard_rows in shard_specs:
         csv_text = render_csv(shard_rows, SHARD_FIELDS)
         shard_path = SHARD_DIR / filename
         shard_path.write_text(csv_text, encoding="utf-8")
+        shard_outputs.append((filename, csv_text))
         byte_size = len(csv_text.encode("utf-8"))
         assert byte_size < 9000, f"{filename} exceeded 9,000 bytes: {byte_size}"
         total_sharded += len(shard_rows)
@@ -318,10 +323,23 @@ def main() -> None:
     assert len(index_md.encode("utf-8")) < 2560, f"INDEX.md unexpectedly large: {len(index_md)}"
     INDEX_MD_PATH.write_text(index_md, encoding="utf-8")
 
+    # Sync real shard files (no symlink, no 101 KB master CSV) into the skill bundle
+    if SKILL_REFERENCES_DIR.is_symlink():
+        SKILL_REFERENCES_DIR.unlink()
+    SKILL_OATH_SHARD_DIR.mkdir(parents=True, exist_ok=True)
+    expected_csvs = {filename for filename, _ in shard_outputs}
+    for existing_csv in SKILL_OATH_SHARD_DIR.glob("*.csv"):
+        if existing_csv.name not in expected_csvs:
+            existing_csv.unlink()
+    for filename, csv_text in shard_outputs:
+        (SKILL_OATH_SHARD_DIR / filename).write_text(csv_text, encoding="utf-8")
+    (SKILL_OATH_SHARD_DIR / "INDEX.md").write_text(index_md, encoding="utf-8")
+
     print(f"Wrote master index: {MASTER_CSV_PATH} ({len(master_rows)} rows)")
     for filename, description, count, byte_size in shard_meta:
         print(f"  {filename:32s} {count:3d} rows  {byte_size:5d} B  ({description})")
     print(f"Wrote manifest: {INDEX_MD_PATH} ({len(index_md.encode('utf-8'))} B)")
+    print(f"Synced {len(shard_outputs) + 1} files to {SKILL_OATH_SHARD_DIR}")
 
 
 if __name__ == "__main__":
